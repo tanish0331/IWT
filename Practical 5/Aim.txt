@@ -1,0 +1,17 @@
+Practical No.: 5
+File: exp5.html
+
+Aim:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A college fest page that embeds an image, an audio file and a video file using the img, audio and video elements. The media files are referenced from the images and media sub-folders.
+
+Concepts Used:
+img (src, alt, width, height), audio and video with controls and preload, source element, poster attribute
+
+How to Run:
+Open exp5.html in a web browser (keep the other files in this folder alongside it).
