@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors &amp; Specificity - Tanish Sharma</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #2c3e50; }
+    p { font-size: 15px; }
+    .profile-card {
+      border: 1px solid #ccc; padding: 16px; border-radius: 6px; max-width: 560px;
+    }
+    .profile-card > h2 { margin-top: 0; color: #1976d2; }
+    .text-muted { color: #6c757d; }
+    #highlight-roll { color: #d32f2f; font-weight: bold; }
+    a[target="_blank"] { background-color: #fff3cd; padding: 4px 8px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="profile-card">
+    <h2>Student Profile: Tanish Sharma</h2>
+    <p id="highlight-roll" class="text-muted">Roll Number: 2610990331
+      (ID selector beats class selector)</p>
+    <p class="text-muted">Batch: 2026 - 2030 (class selector overrides inherited colour)</p>
+    <p style="color: #2e7d32;">Inline style beats both ID and class selectors</p>
+    <p>Department: Computer Science &amp; Engineering
+      (inherits font and colour from body)</p>
+    <a href="https://chitkara.edu.in" target="_blank"
+       rel="noopener noreferrer">Chitkara Official Portal (Attribute Selector)</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+Practical No.: 12
+File: exp12.html
+
+Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+
+Tools / Technologies:
+HTML5, CSS3 (internal)
+
+Description:
+A student profile page that demonstrates CSS selectors (element, class, ID, attribute and child combinator) along with specificity (inline > ID > class/attribute > element) and inheritance of properties from parent to child elements.
+
+Concepts Used:
+Element, class, ID, attribute and combined selectors, specificity, inheritance, inline style
+
+How to Run:
+Open exp12.html in a web browser (keep the other files in this folder alongside it).
