@@ -1,0 +1,17 @@
+Practical No.: 2
+File: exp2.html
+
+Aim:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A personal profile page that uses the HTML5 document structure with a title, headings, paragraphs, a comment, a horizontal rule, text formatting and hyperlinks (an external website link and an email link).
+
+Concepts Used:
+HTML5 document structure, title, h1-h3, p, hr, strong/em/u/mark/code, sub/sup, comments, anchor tag (target=_blank, mailto)
+
+How to Run:
+Open exp2.html in a web browser (keep the other files in this folder alongside it).
