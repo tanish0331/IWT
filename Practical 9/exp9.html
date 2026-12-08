@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara Student Portal - UI/UX Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #222; }
+    nav {
+      background: #b71c1c; color: #fff; padding: 12px 24px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+    }
+    nav a { color: #fff; text-decoration: none; margin-left: 16px; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .container {
+      max-width: 800px; margin: 24px auto; padding: 20px;
+      background: #fff; border-radius: 8px;
+    }
+    section { margin-bottom: 24px; }
+    .alert { padding: 12px; border-left: 4px solid; margin-bottom: 16px; }
+    .alert-success { background: #e8f5e9; color: #2e7d32; }
+    .alert-info { background: #e3f2fd; color: #1565c0; }
+    label { display: block; margin-top: 8px; font-weight: bold; }
+    input, button { padding: 10px; margin-top: 8px; width: 100%; box-sizing: border-box; }
+    button {
+      background: #b71c1c; color: #fff; border: none; border-radius: 4px;
+      cursor: pointer; font-weight: bold;
+    }
+    button:hover { background: #8e1515; }
+  </style>
+</head>
+<body>
+  <nav>
+    <span><strong>Chitkara Chalkpad Portal</strong></span>
+    <div>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#attendance">Attendance</a>
+      <a href="#leave">Leave Request</a>
+    </div>
+  </nav>
+  <main class="container">
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <div class="alert alert-success" role="status">&#10004; Welcome back,
+        <strong>Tanish Sharma (2610990331)</strong>! Your lab file status is active.</div>
+      <div class="alert alert-info">&#8505; Reminder: submit your practical file
+        before the viva.</div>
+    </section>
+    <section id="attendance">
+      <h2>Attendance</h2>
+      <p>Check your subject-wise attendance for the current semester.</p>
+      <button type="button">View Attendance</button>
+    </section>
+    <section id="leave">
+      <h2>Quick Leave Application</h2>
+      <form action="#" method="post">
+        <label for="reason">Reason for Duty/Medical Leave:</label>
+        <input type="text" id="reason" name="reason"
+               placeholder="Enter event or medical details..." required>
+        <button type="submit">Submit Request</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
