@@ -1,0 +1,17 @@
+Practical No.: 8
+File: exp8.html
+
+Aim:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Tools / Technologies:
+HTML5
+
+Description:
+An online college course webpage with a title, meta tags (charset, viewport, author, description, keywords, robots), a favicon linked with link rel=icon, and semantic elements (header, nav, main, article, footer) with a clear heading hierarchy for basic SEO.
+
+Concepts Used:
+meta tags (charset, viewport, author, description, keywords, robots), title, favicon (link rel=icon), semantic elements, headings h1-h3, basic SEO practices
+
+How to Run:
+Open exp8.html in a web browser (keep the other files in this folder alongside it).
