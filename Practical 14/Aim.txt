@@ -1,0 +1,17 @@
+Practical No.: 14
+File: exp14.html
+
+Aim:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Tools / Technologies:
+HTML5, CSS3 (internal)
+
+Description:
+A responsive food menu built with CSS Flexbox. The container uses flex-direction, flex-wrap, justify-content, align-items and gap, each menu item is itself a column flex container, and the viewport meta tag keeps the layout responsive on mobile screens.
+
+Concepts Used:
+display: flex, flex-direction, flex-wrap, justify-content, align-items, gap, flex (grow, shrink, basis), max-width, nested flex container, viewport meta tag
+
+How to Run:
+Open exp14.html in a web browser (keep the other files in this folder alongside it).

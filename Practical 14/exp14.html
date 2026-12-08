@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Campus Food Menu - Tanish Sharma (2610990331)</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; background: #f8fafc; }
+    .menu-container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 16px;
+    }
+    .menu-item {
+      flex: 1 1 220px;
+      max-width: 320px;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 16px;
+      text-align: center;
+    }
+    .menu-item h3 { margin: 0 0 8px; }
+    .menu-item p { margin: 0 0 12px; }
+    .menu-item .price { margin: auto 0 0; color: #b71c1c; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Chitkara Square Food Court Catalogue</h1>
+  <p>Prepared by Tanish Sharma (Roll No: 2610990331)</p>
+  <div class="menu-container">
+    <div class="menu-item">
+      <h3>Paneer Tikka Wrap</h3>
+      <p>Fresh grilled wrap</p>
+      <p class="price">&#8377; 120</p>
+    </div>
+    <div class="menu-item">
+      <h3>Cold Coffee</h3>
+      <p>Chilled espresso blend</p>
+      <p class="price">&#8377; 80</p>
+    </div>
+    <div class="menu-item">
+      <h3>Margherita Pizza</h3>
+      <p>Wood-fired cheese pizza</p>
+      <p class="price">&#8377; 199</p>
+    </div>
+    <div class="menu-item">
+      <h3>Veg Burger</h3>
+      <p>Crispy patty with fresh veggies and a house sauce</p>
+      <p class="price">&#8377; 99</p>
+    </div>
+    <div class="menu-item">
+      <h3>Masala Fries</h3>
+      <p>Crunchy fries tossed in spices</p>
+      <p class="price">&#8377; 70</p>
+    </div>
+    <div class="menu-item">
+      <h3>Chocolate Shake</h3>
+      <p>Thick and creamy</p>
+      <p class="price">&#8377; 110</p>
+    </div>
+  </div>
+</body>
+</html>
