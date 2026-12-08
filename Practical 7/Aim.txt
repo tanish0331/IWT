@@ -1,0 +1,17 @@
+Practical No.: 7
+File: exp7.html
+
+Aim:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Tools / Technologies:
+HTML5, CSS3 (internal)
+
+Description:
+The student registration form with HTML5 validation added. Mandatory fields use required, text length is limited with minlength and maxlength, the age is limited with min and max, the email field uses the email type, and the phone number is checked with a pattern. Submit and Reset buttons are included.
+
+Concepts Used:
+required, minlength, maxlength, min, max, pattern, email input type, placeholder, title, autocomplete, submit and reset buttons
+
+How to Run:
+Open exp7.html in a web browser (keep the other files in this folder alongside it).
