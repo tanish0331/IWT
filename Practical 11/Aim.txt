@@ -1,0 +1,17 @@
+Practical No.: 11
+File: exp11.html, style.css
+
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A page styled with all three CSS methods. Inline CSS is set with the style attribute, internal CSS is written inside the style tag, and external CSS is linked from style.css. It uses element and class selectors, HEX and RGB colours, px, rem and % units, and typography and text properties.
+
+Concepts Used:
+Inline, internal and external CSS, selectors, colours (HEX, RGB), units (px, rem, %), font-family, letter-spacing, text-transform, text-align
+
+How to Run:
+Open exp11.html in a web browser (keep the other files in this folder alongside it).
