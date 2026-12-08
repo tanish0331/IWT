@@ -1,0 +1,17 @@
+Practical No.: 4
+File: exp4.html
+
+Aim:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Tools / Technologies:
+HTML5, CSS3 (internal)
+
+Description:
+A course information page with an unordered list of courses, a nested ordered list of subjects, a table of course details, hyperlinks (including an external learning website) and navigation links to the sections of the page.
+
+Concepts Used:
+ul, ol, nested lists, table (caption, thead, tbody, tfoot, tr, th, td, colspan), anchor tag, nav links, internal CSS
+
+How to Run:
+Open exp4.html in a web browser (keep the other files in this folder alongside it).
