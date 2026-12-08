@@ -1,0 +1,17 @@
+Practical No.: 10
+File: exp10.html
+
+Aim:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Tools / Technologies:
+HTML5, CSS3 (internal)
+
+Description:
+An accessible version of the college/student webpage with a skip-to-content link, labels linked to form controls, alternative text for the image, ARIA attributes, keyboard-friendly navigation and a visible focus outline.
+
+Concepts Used:
+Web accessibility (WCAG, WAI-ARIA), label for, alt text, aria-label, aria-labelledby, aria-describedby, role, tabindex, skip link, focus style, landmark elements
+
+How to Run:
+Open exp10.html in a web browser (keep the other files in this folder alongside it).
