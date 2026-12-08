@@ -1,0 +1,17 @@
+Practical No.: 3
+File: exp3.html
+
+Aim:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A department webpage built with semantic HTML5 elements: a header with the department name, a nav bar with links to the sections of the page, a main area containing a section, an article and an aside, and a footer with the copyright line.
+
+Concepts Used:
+Semantic elements: header, nav, main, section, article, aside, footer; in-page anchor links using id and href=#
+
+How to Run:
+Open exp3.html in a web browser (keep the other files in this folder alongside it).
