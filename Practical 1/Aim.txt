@@ -1,0 +1,17 @@
+Practical No.: 1
+File: exp1.html
+
+Aim:
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+Tools / Technologies:
+HTML5, Browser Developer Tools
+
+Description:
+A simple HTML page is opened in the browser, which acts as the client and sends an HTTP request to the web server. The Network tab of the browser Developer Tools (F12) is used to observe the request URL, HTTP method, status code, response headers and loading time of the response.
+
+Concepts Used:
+Client-server architecture, HTTP request and response, status codes, response headers, Network tab of Developer Tools
+
+How to Run:
+Open exp1.html in a web browser (keep the other files in this folder alongside it).
