@@ -1,0 +1,17 @@
+Practical No.: 13
+File: exp13.html
+
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Tools / Technologies:
+HTML5, CSS3 (internal)
+
+Description:
+A product/service card layout that demonstrates the CSS box model with margin, padding, border, background, width and height. Two identical cards are compared: one with box-sizing: border-box and one with content-box.
+
+Concepts Used:
+CSS box model, margin, padding, border, background, width, height, box-sizing (border-box and content-box)
+
+How to Run:
+Open exp13.html in a web browser (keep the other files in this folder alongside it).

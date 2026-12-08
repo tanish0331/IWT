@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Box Model Card - Tanish Sharma (2610990331)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: sans-serif; background: #f8fafc; text-align: center; }
+    .product-card {
+      display: inline-block;
+      vertical-align: top;
+      width: 320px;
+      min-height: 260px;
+      margin: 30px 15px;
+      padding: 20px;
+      border: 2px solid #1e293b;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #ffffff, #f1f5f9);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      text-align: left;
+    }
+    .content-box { box-sizing: content-box; }
+    .badge {
+      background: #ef4444; color: #fff; padding: 4px 10px;
+      border-radius: 4px; font-size: 12px;
+    }
+    .price { font-size: 20px; font-weight: bold; color: #0f172a; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <div class="product-card">
+    <span class="badge">box-sizing: border-box</span>
+    <h3>ASUS Vivobook Pro 16 (RTX 4050)</h3>
+    <p>16-inch FHD+, Intel Core i7, 16GB RAM, 512GB SSD.
+      Designed by Tanish Sharma (2610990331).</p>
+    <div class="price">&#8377; 84,990</div>
+  </div>
+  <div class="product-card content-box">
+    <span class="badge">box-sizing: content-box</span>
+    <h3>ASUS Vivobook Pro 16 (RTX 4050)</h3>
+    <p>16-inch FHD+, Intel Core i7, 16GB RAM, 512GB SSD.
+      Designed by Tanish Sharma (2610990331).</p>
+    <div class="price">&#8377; 84,990</div>
+  </div>
+</body>
+</html>
