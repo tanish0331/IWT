@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Portal</title>
+</head>
+<body>
+  <h2>Chitkara University Student Registration</h2>
+  <form action="#" method="post">
+    <p>
+      <label for="fullname">Full Name:</label><br>
+      <input type="text" id="fullname" name="fullname" value="Tanish Sharma">
+    </p>
+    <p>
+      <label for="rollno">Roll Number:</label><br>
+      <input type="text" id="rollno" name="rollno" value="2610990331">
+    </p>
+    <p>
+      <label for="password">Portal Password:</label><br>
+      <input type="password" id="password" name="password">
+    </p>
+    <fieldset>
+      <legend>Gender</legend>
+      <input type="radio" id="male" name="gender" value="Male" checked>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label>
+    </fieldset>
+    <fieldset>
+      <legend>Elective Domains</legend>
+      <input type="checkbox" id="web" name="domain" value="Web" checked>
+      <label for="web">Web Dev</label>
+      <input type="checkbox" id="ai" name="domain" value="AI">
+      <label for="ai">AI &amp; ML</label>
+      <input type="checkbox" id="cloud" name="domain" value="Cloud">
+      <label for="cloud">Cloud</label>
+    </fieldset>
+    <p>
+      <label for="campus">Select Campus:</label>
+      <select id="campus" name="campus">
+        <option value="Punjab">Punjab Campus</option>
+        <option value="Himachal">Himachal Pradesh Campus</option>
+      </select>
+    </p>
+    <p>
+      <label for="address">Residential Address:</label><br>
+      <textarea id="address" name="address" rows="3" cols="35"></textarea>
+    </p>
+    <button type="submit">Register</button>
+    <button type="reset">Clear</button>
+  </form>
+</body>
+</html>

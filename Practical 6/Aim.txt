@@ -1,0 +1,17 @@
+Practical No.: 6
+File: exp6.html
+
+Aim:
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A student registration form built with the form element. It collects data using input fields of type checkbox, password, radio and text, a dropdown list, a text area and buttons, with labels and fieldset grouping.
+
+Concepts Used:
+form, fieldset, legend, label, input types (checkbox, password, radio, text), select/option, textarea, button, checked, rows and cols
+
+How to Run:
+Open exp6.html in a web browser (keep the other files in this folder alongside it).
